@@ -1,0 +1,39 @@
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  width: 300px;
+  margin: 0 auto;
+}
+
+.cell {
+  width: 100px;
+  height: 100px;
+}
+
+.winner {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.playdiv {
+margin-top: 50px;
+display: flex;
+justify-content: center;
+gap: 20px;
+}
+
+#playBtn, #resetBtn {
+font-size: 20px;
+border-radius: 5px;
+padding: 10px;
+}
+
+#playBtn:hover {
+  background-color: darkgray; /* highlight color */
+}
+
+.title {
+    text-align: center;
+    padding: 10px;
+}
